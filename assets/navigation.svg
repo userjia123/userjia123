@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-label="Illustrative TD3 detour in the compact Gazebo warehouse">
+  <title>How the hybrid controller switches</title>
+  <desc>The four racks follow the Gazebo world geometry at 34 pixels per metre. The blocked path, obstacle, and detour illustrate the algorithm. They are not measured trajectories.</desc>
+  <defs>
+    <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17V0H17" fill="none" stroke="#b2f6ed" stroke-opacity=".12"/>
+    </pattern>
+    <g id="rack">
+      <rect x="-12.75" y="-37.4" width="25.5" height="74.8" rx="2.5" fill="#244864" stroke="#7294a9" stroke-width="1.5"/>
+      <path d="M-10 -19H10M-10 0H10M-10 19H10" stroke="#6b8ea3" stroke-width="1.5"/>
+    </g>
+    <style>
+      text{font-family:'Segoe UI',Arial,sans-serif;fill:#edf6ff}
+      .note{fill:#bfd2df;font-size:19px}
+      .step{font-size:21px;font-weight:600}
+    </style>
+  </defs>
+  <rect width="1000" height="350" fill="#0c1b2b" rx="14"/>
+  <g transform="translate(182 175)">
+    <rect x="-149.6" y="-149.6" width="299.2" height="299.2" fill="url(#grid)" stroke="#57758b" stroke-width="5.44"/>
+    <!-- compact_training_warehouse.world, four 0.75 x 2.20 m shelves at (+/-1.4, +/-1.75) m -->
+    <use xlink:href="#rack" x="-47.6" y="59.5"/><use xlink:href="#rack" x="47.6" y="59.5"/>
+    <use xlink:href="#rack" x="-47.6" y="-59.5"/><use xlink:href="#rack" x="47.6" y="-59.5"/>
+    <path d="M-119 0H117" fill="none" stroke="#86a8c5" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <path d="M-119 0H-30" fill="none" stroke="#66b7ff" stroke-width="4.5"/>
+    <path d="M-30 0C-15 0 -22 -24 0 -24S15 0 30 0" fill="none" stroke="#64edd3" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M30 0H117" fill="none" stroke="#66b7ff" stroke-width="4.5"/>
+    <rect x="-8" y="-8" width="16" height="16" rx="2" fill="#f7a46d" transform="rotate(29)"/>
+    <g fill="#0c1b2b" stroke="#67e8d0" stroke-width="3"><circle cx="-30" r="4.5"/><circle cx="30" r="4.5"/></g>
+    <circle cx="-119" r="6" fill="#66b7ff"/><path d="M-94 -6l10 6-10 6M73 -6l10 6-10 6" fill="none" stroke="#9bd6ff" stroke-width="3"/>
+    <circle cx="117" r="8" fill="#0c1b2b" stroke="#66b7ff" stroke-width="3"/><circle cx="117" r="3" fill="#66b7ff"/>
+  </g>
+  <g transform="translate(377 0)">
+    <text y="55" font-size="30" font-weight="700">Hybrid navigation in Gazebo</text>
+    <g transform="translate(0 96)">
+      <path d="M0 0H33" stroke-width="5" stroke="#66b7ff"/>
+      <text class="step" x="48" y="6">Track the global path</text>
+      <text class="note" x="48" y="32">Check the next 1.2 m for obstacles.</text>
+    </g>
+    <g transform="translate(0 166)">
+      <rect x="9" y="-8" width="16" height="16" rx="2" fill="#f7a46d" transform="rotate(29 17 0)"/>
+      <text class="step" x="48" y="6">Find a point beyond the blockage</text>
+      <text class="note" x="48" y="32">Look for 0.4 m of clear path before switching.</text>
+    </g>
+    <g transform="translate(0 236)">
+      <path d="M0 4Q16 -16 33 4" stroke-width="5" fill="none" stroke="#64edd3"/>
+      <text class="step" x="48" y="6">Take a local detour with TD3</text>
+      <text class="note" x="48" y="32">Use 2D LiDAR to steer back to the global path.</text>
+    </g>
+    <text y="317" style="fill:#8eaabd;font:17px Consolas,monospace">8.8 × 8.8 m warehouse  ·  Illustrative route</text>
+  </g>
+</svg>
