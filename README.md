@@ -1,3 +1,5 @@
+[![userjia123 · Embedded systems and mobile robotics](assets/waveform.svg)](https://github.com/userjia123/RT-AGV)
+
 **I build firmware and navigation software for mobile robots.** I like tracing what happens between a click on a map and the next encoder tick.
 
 [![RT-Thread packages · PR 2026 merged](https://img.shields.io/badge/RT--Thread_packages-PR_%232026_merged-8054bf?logo=github&logoColor=white)](https://github.com/RT-Thread/packages/pull/2026)
