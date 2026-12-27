@@ -1,4 +1,4 @@
-[![userjia123 · Embedded systems and mobile robotics · RT-AGV follows a route and scans two inspection stations](assets/rt-agv-profile.svg)](https://raw.githubusercontent.com/userjia123/userjia123/main/assets/rt-agv.png "View the full-size RT-AGV render. The electronics layout is illustrative.")
+[![userjia123 · Embedded systems and mobile robotics · RT-AGV illustrates TD3 obstacle avoidance by detouring around a cart, rejoining its route and scanning two stations](assets/rt-agv-profile.svg)](https://raw.githubusercontent.com/userjia123/userjia123/main/assets/rt-agv.png "View the full-size RT-AGV render. The electronics layout is illustrative.")
 
 **I build firmware and navigation software for mobile robots.** I like tracing what happens between a click on a map and the next encoder tick.
 
